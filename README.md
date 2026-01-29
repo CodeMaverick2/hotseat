@@ -1,10 +1,11 @@
 # HotSeat - Mobile Party Game
 
 ## Demo
-<video width="800" controls>
-  <source src="demo/demohotseat.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+
+
+https://github.com/user-attachments/assets/7b8f1af6-e353-4702-9e71-a8f014292371
+
+
 
 ---
 
