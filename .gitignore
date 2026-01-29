@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native builds
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.kotlin/
+
+# Generated native folders
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment variables (keep .example files)
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Explicitly track example env files
+!.env.example
+!backend/.env.example
+
+# macOS
+.DS_Store
+*.pem
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# Expo example app
+app-example
+
+# Claude Code
+.claude/
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+
+# Build outputs
+build/
